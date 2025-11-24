@@ -98,7 +98,6 @@ fun LoginScreen(navcontroller: NavController) {
             trailingIcon = {
                 val image = if (passwordVisible)
                     Icons.Outlined.Person
-                Icons.Filled.Person
                 else
                     Icons.Default.FavoriteBorder
                 IconButton(onClick = { passwordVisible = !passwordVisible }) {
